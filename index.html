@@ -1,0 +1,1886 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="fa-IR">
+
+<head>
+    <meta charset="Utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/css/mdb.rtl.min.css">
+    <link rel="stylesheet" href="./assets/css/mdb.dark.rtl.min.css">
+    <link rel="stylesheet" href="./assets/css/all.min.css">
+    <link rel="stylesheet" href="./assets/css/fonts.css">
+    <link rel="stylesheet" href="./assets/css/swiper-bundle.min.css">
+    <link rel="stylesheet" href="./assets/css/animate.css">
+    <link rel="stylesheet" href="./assets/css/sweetalert2.min.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <style>
+        /* .myslider-content{
+        width: 100%;
+        height: 400px;
+        display: flex;
+        justify-content: center !important;
+        align-items: center !important;
+        background: url("<?php //echo esc_url( home_url( '/' ) ); ?>wp-content/themes//assets/images/slider.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        color:white;
+    }
+    .myslider-content h1{
+        color:white;
+    } */
+    </style>
+
+</head>
+
+
+<body>
+    
+    <div class="swiper hiroSwiper">
+        <div class="swiper-wrapper">
+            <div class="swiper-slide"><img src="assets/images/slider.jpg" alt="slide"></div>
+            <div class="swiper-slide"><img src="assets/images/slider.jpg" alt="slide"></div>
+            <div class="swiper-slide"><img src="assets/images/slider.jpg" alt="slide"></div>
+            <div class="swiper-slide"><img src="assets/images/slider.jpg" alt="slide"></div>
+            <div class="swiper-slide"><img src="assets/images/slider.jpg" alt="slide"></div>
+            <div class="swiper-slide"><img src="assets/images/slider.jpg" alt="slide"></div>
+            <div class="swiper-slide"><img src="assets/images/slider.jpg" alt="slide"></div>
+            <div class="swiper-slide"><img src="assets/images/slider.jpg" alt="slide"></div>
+            <div class="swiper-slide"><img src="assets/images/slider.jpg" alt="slide"></div>
+        </div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+    </div>
+
+    <section id="slider">
+        <div class="myslider-content">
+
+        </div>
+    </section>
+    <header class="sec-bg-color">
+        <section class="superheader px-3">
+            <section id="menu">
+                <div class="d-block d-xl-none mobileMenu">
+                    <ul>
+                        <li>
+                            <div class="row cf">
+                                <div class="threeHamburger menuCol">
+                                    <div class="hamburger" id="hamburger-5">
+                                        <span class="line"></span>
+                                        <span class="line"></span>
+                                        <span class="line"></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="d-none d-xl-flex justify-content-between align-items-center desktop">
+                    <ul>
+                        <li><a href="#">لورم</a></li>
+                        <li><a href="#">لورم</a></li>
+                        <li><a href="#">لورم</a></li>
+                        <li><a href="#">لورم</a></li>
+                        <li><a href="#">لورم</a></li>
+                    </ul>
+                    <ul>
+                        <li><a href="#">لورم</a></li>
+                        <li><a href="#">لورم</a></li>
+                        <li><a href="#">لورم</a></li>
+                        <li><a href="#">لورم</a></li>
+                        <li><a href="#">لورم</a></li>
+                    </ul>
+                </div>
+            </section>
+            <h1 class="text-center m-auto iransance d-block d-sm-block d-lg-none">
+                رشتوران داینو
+            </h1>
+            <section id="cat-icon" class="d-block d-xl-none mobileMenu  cursor-pointer">
+                <ul>
+                    <li>
+                        <img src="./assets/images/menu.png" alt="menu-cat" class="w-100">
+                    </li>
+                </ul>
+            </section>
+        </section>
+        <section class="main-header">
+            <!-- <p class="all-cat-title">
+                <span>
+                   همه دسته بندی ها در یک نگاه
+                </span>
+            </p> -->
+            <section class="swiper-container mySwipercenter">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide" id="slide-for-top-<?=$id?>">
+                        <div class="product-cat-container" id="top-product-<?=$id?>">
+                            <p class="product-icon">
+                                <img src="assets/images/steak.png" alt="steak" class="w-100">
+                            </p>
+                            <p class="product-icon-txt">
+                                استیک
+                            </p>
+                        </div>
+                    </div>
+                    <div class="swiper-slide" id="slide-for-top-<?=$id?>">
+                        <div class="product-cat-container" id="top-product-<?=$id?>">
+                            <p class="product-icon">
+                                <img src="assets/images/steak.png" alt="steak" class="w-100">
+                            </p>
+                            <p class="product-icon-txt">
+                                استیک
+                            </p>
+                        </div>
+                    </div>
+                    <div class="swiper-slide" id="slide-for-top-<?=$id?>">
+                        <div class="product-cat-container" id="top-product-<?=$id?>">
+                            <p class="product-icon">
+                                <img src="assets/images/steak.png" alt="steak" class="w-100">
+                            </p>
+                            <p class="product-icon-txt">
+                                استیک
+                            </p>
+                        </div>
+                    </div>
+                    <div class="swiper-slide" id="slide-for-top-<?=$id?>">
+                        <div class="product-cat-container" id="top-product-<?=$id?>">
+                            <p class="product-icon">
+                                <img src="assets/images/steak.png" alt="steak" class="w-100">
+                            </p>
+                            <p class="product-icon-txt">
+                                استیک
+                            </p>
+                        </div>
+                    </div>
+                    <div class="swiper-slide" id="slide-for-top-<?=$id?>">
+                        <div class="product-cat-container" id="top-product-<?=$id?>">
+                            <p class="product-icon">
+                                <img src="assets/images/steak.png" alt="steak" class="w-100">
+                            </p>
+                            <p class="product-icon-txt">
+                                استیک
+                            </p>
+                        </div>
+                    </div>
+                    <div class="swiper-slide" id="slide-for-top-<?=$id?>">
+                        <div class="product-cat-container" id="top-product-<?=$id?>">
+                            <p class="product-icon">
+                                <img src="assets/images/steak.png" alt="steak" class="w-100">
+                            </p>
+                            <p class="product-icon-txt">
+                                استیک
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+    </header>
+    <main>
+        <div class="container">
+            <section id="esperso-milk1" class="main-product-cat-section">
+                <section class="main-title">
+                    <img src="./assets/images/back-cat-1.png" class="w-100" alt="{$firstProductCat}" class="w-100">
+                </section>
+                <div class="xs-px-0 md-px-3">
+                    <section class="container">
+                        <div class="row">
+                            <div class="col-12 col-md-6 mb-3">
+                                <div class="card main-page-foodcard">
+                                    <div class="row">
+                                        <div class="col-6 col-md-3 mb-p-0">
+                                            <div class="card-img rounded">
+                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                            </div>
+                                        </div>
+                                        <div class="col-6 col-md-9 mb-p-0">
+                                            <div class="product-content-container">
+                                                <section class="topcontent">
+                                                    <h3>
+                                                        استیک
+                                                       </h3>
+                                                    <p>
+                                                        استیک های خوشمزه
+                                                        </p>
+                                                </section>
+                                                <section class="product-price">
+                                                    <p class="price-container">
+                                                        60000<br /> تومان
+                                                    </p>
+
+                                                </section>
+                                            </div>
+                                            <div class="add-minu-container">
+                                                <section class="add-remove-basket-main">
+                                                    <div class="input-group">
+                                                        <div class="input-group-text plus-minus-btn-product" readonly>
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                plus-btn">
+                                                                +
+                                                            </a>
+                                                        </div>
+                                                        <input type="number" class="form-control" value="0" readonly
+                                                            placeholder="تعداد" aria-label="Input group
+                                                            example" aria-describedby="btnGroupAddon2" min="0"
+                                                            max="300" />
+                                                        <input type="hidden" value="{$productId}">
+                                                        <div class="input-group-text plus-minus-btn-product">
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                minus-btn">
+                                                                -
+                                                            </a>
+
+                                                        </div>
+                                                    </div>
+                                                </section>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 mb-3">
+                                <div class="card main-page-foodcard">
+                                    <div class="row">
+                                        <div class="col-6 col-md-3 mb-p-0">
+                                            <div class="card-img rounded">
+                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                            </div>
+                                        </div>
+                                        <div class="col-6 col-md-9 mb-p-0">
+                                            <div class="product-content-container">
+                                                <section class="topcontent">
+                                                    <h3>
+                                                        استیک
+                                                       </h3>
+                                                    <p>
+                                                        استیک های خوشمزه
+                                                        </p>
+                                                </section>
+                                                <section class="product-price">
+                                                    <p class="price-container">
+                                                        60000<br /> تومان
+                                                    </p>
+
+                                                </section>
+                                            </div>
+                                            <div class="add-minu-container">
+                                                <section class="add-remove-basket-main">
+                                                    <div class="input-group">
+                                                        <div class="input-group-text plus-minus-btn-product" readonly>
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                plus-btn">
+                                                                +
+                                                            </a>
+                                                        </div>
+                                                        <input type="number" class="form-control" value="0" readonly
+                                                            placeholder="تعداد" aria-label="Input group
+                                                            example" aria-describedby="btnGroupAddon2" min="0"
+                                                            max="300" />
+                                                        <input type="hidden" value="{$productId}">
+                                                        <div class="input-group-text plus-minus-btn-product">
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                minus-btn">
+                                                                -
+                                                            </a>
+
+                                                        </div>
+                                                    </div>
+                                                </section>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 mb-3">
+                                <div class="card main-page-foodcard">
+                                    <div class="row">
+                                        <div class="col-6 col-md-3 mb-p-0">
+                                            <div class="card-img rounded">
+                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                            </div>
+                                        </div>
+                                        <div class="col-6 col-md-9 mb-p-0">
+                                            <div class="product-content-container">
+                                                <section class="topcontent">
+                                                    <h3>
+                                                        استیک
+                                                       </h3>
+                                                    <p>
+                                                        استیک های خوشمزه
+                                                        </p>
+                                                </section>
+                                                <section class="product-price">
+                                                    <p class="price-container">
+                                                        60000<br /> تومان
+                                                    </p>
+
+                                                </section>
+                                            </div>
+                                            <div class="add-minu-container">
+                                                <section class="add-remove-basket-main">
+                                                    <div class="input-group">
+                                                        <div class="input-group-text plus-minus-btn-product" readonly>
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                plus-btn">
+                                                                +
+                                                            </a>
+                                                        </div>
+                                                        <input type="number" class="form-control" value="0" readonly
+                                                            placeholder="تعداد" aria-label="Input group
+                                                            example" aria-describedby="btnGroupAddon2" min="0"
+                                                            max="300" />
+                                                        <input type="hidden" value="{$productId}">
+                                                        <div class="input-group-text plus-minus-btn-product">
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                minus-btn">
+                                                                -
+                                                            </a>
+
+                                                        </div>
+                                                    </div>
+                                                </section>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 mb-3">
+                                <div class="card main-page-foodcard">
+                                    <div class="row">
+                                        <div class="col-6 col-md-3 mb-p-0">
+                                            <div class="card-img rounded">
+                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                            </div>
+                                        </div>
+                                        <div class="col-6 col-md-9 mb-p-0">
+                                            <div class="product-content-container">
+                                                <section class="topcontent">
+                                                    <h3>
+                                                        استیک
+                                                       </h3>
+                                                    <p>
+                                                        استیک های خوشمزه
+                                                        </p>
+                                                </section>
+                                                <section class="product-price">
+                                                    <p class="price-container">
+                                                        60000<br /> تومان
+                                                    </p>
+
+                                                </section>
+                                            </div>
+                                            <div class="add-minu-container">
+                                                <section class="add-remove-basket-main">
+                                                    <div class="input-group">
+                                                        <div class="input-group-text plus-minus-btn-product" readonly>
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                plus-btn">
+                                                                +
+                                                            </a>
+                                                        </div>
+                                                        <input type="number" class="form-control" value="0" readonly
+                                                            placeholder="تعداد" aria-label="Input group
+                                                            example" aria-describedby="btnGroupAddon2" min="0"
+                                                            max="300" />
+                                                        <input type="hidden" value="{$productId}">
+                                                        <div class="input-group-text plus-minus-btn-product">
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                minus-btn">
+                                                                -
+                                                            </a>
+
+                                                        </div>
+                                                    </div>
+                                                </section>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 mb-3">
+                                <div class="card main-page-foodcard">
+                                    <div class="row">
+                                        <div class="col-6 col-md-3 mb-p-0">
+                                            <div class="card-img rounded">
+                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                            </div>
+                                        </div>
+                                        <div class="col-6 col-md-9 mb-p-0">
+                                            <div class="product-content-container">
+                                                <section class="topcontent">
+                                                    <h3>
+                                                        استیک
+                                                       </h3>
+                                                    <p>
+                                                        استیک های خوشمزه
+                                                        </p>
+                                                </section>
+                                                <section class="product-price">
+                                                    <p class="price-container">
+                                                        60000<br /> تومان
+                                                    </p>
+
+                                                </section>
+                                            </div>
+                                            <div class="add-minu-container">
+                                                <section class="add-remove-basket-main">
+                                                    <div class="input-group">
+                                                        <div class="input-group-text plus-minus-btn-product" readonly>
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                plus-btn">
+                                                                +
+                                                            </a>
+                                                        </div>
+                                                        <input type="number" class="form-control" value="0" readonly
+                                                            placeholder="تعداد" aria-label="Input group
+                                                            example" aria-describedby="btnGroupAddon2" min="0"
+                                                            max="300" />
+                                                        <input type="hidden" value="{$productId}">
+                                                        <div class="input-group-text plus-minus-btn-product">
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                minus-btn">
+                                                                -
+                                                            </a>
+
+                                                        </div>
+                                                    </div>
+                                                </section>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 mb-3">
+                                <div class="card main-page-foodcard">
+                                    <div class="row">
+                                        <div class="col-6 col-md-3 mb-p-0">
+                                            <div class="card-img rounded">
+                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                            </div>
+                                        </div>
+                                        <div class="col-6 col-md-9 mb-p-0">
+                                            <div class="product-content-container">
+                                                <section class="topcontent">
+                                                    <h3>
+                                                        استیک
+                                                       </h3>
+                                                    <p>
+                                                        استیک های خوشمزه
+                                                        </p>
+                                                </section>
+                                                <section class="product-price">
+                                                    <p class="price-container">
+                                                        60000<br /> تومان
+                                                    </p>
+
+                                                </section>
+                                            </div>
+                                            <div class="add-minu-container">
+                                                <section class="add-remove-basket-main">
+                                                    <div class="input-group">
+                                                        <div class="input-group-text plus-minus-btn-product" readonly>
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                plus-btn">
+                                                                +
+                                                            </a>
+                                                        </div>
+                                                        <input type="number" class="form-control" value="0" readonly
+                                                            placeholder="تعداد" aria-label="Input group
+                                                            example" aria-describedby="btnGroupAddon2" min="0"
+                                                            max="300" />
+                                                        <input type="hidden" value="{$productId}">
+                                                        <div class="input-group-text plus-minus-btn-product">
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                minus-btn">
+                                                                -
+                                                            </a>
+
+                                                        </div>
+                                                    </div>
+                                                </section>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </section>
+            <section id="esperso-milk1" class="main-product-cat-section">
+                <section class="main-title">
+                    <img src="./assets/images/back-cat-1.png" class="w-100" alt="{$firstProductCat}" class="w-100">
+                </section>
+                <div class="xs-px-0 md-px-3">
+                    <section class="container">
+                        <div class="row">
+                            <div class="col-12 col-md-6 mb-3">
+                                <div class="card main-page-foodcard">
+                                    <div class="row">
+                                        <div class="col-6 col-md-3 mb-p-0">
+                                            <div class="card-img rounded">
+                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                            </div>
+                                        </div>
+                                        <div class="col-6 col-md-9 mb-p-0">
+                                            <div class="product-content-container">
+                                                <section class="topcontent">
+                                                    <h3>
+                                                        استیک
+                                                       </h3>
+                                                    <p>
+                                                        استیک های خوشمزه
+                                                        </p>
+                                                </section>
+                                                <section class="product-price">
+                                                    <p class="price-container">
+                                                        60000<br /> تومان
+                                                    </p>
+
+                                                </section>
+                                            </div>
+                                            <div class="add-minu-container">
+                                                <section class="add-remove-basket-main">
+                                                    <div class="input-group">
+                                                        <div class="input-group-text plus-minus-btn-product" readonly>
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                plus-btn">
+                                                                +
+                                                            </a>
+                                                        </div>
+                                                        <input type="number" class="form-control" value="0" readonly
+                                                            placeholder="تعداد" aria-label="Input group
+                                                            example" aria-describedby="btnGroupAddon2" min="0"
+                                                            max="300" />
+                                                        <input type="hidden" value="{$productId}">
+                                                        <div class="input-group-text plus-minus-btn-product">
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                minus-btn">
+                                                                -
+                                                            </a>
+
+                                                        </div>
+                                                    </div>
+                                                </section>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 mb-3">
+                                <div class="card main-page-foodcard">
+                                    <div class="row">
+                                        <div class="col-6 col-md-3 mb-p-0">
+                                            <div class="card-img rounded">
+                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                            </div>
+                                        </div>
+                                        <div class="col-6 col-md-9 mb-p-0">
+                                            <div class="product-content-container">
+                                                <section class="topcontent">
+                                                    <h3>
+                                                        استیک
+                                                       </h3>
+                                                    <p>
+                                                        استیک های خوشمزه
+                                                        </p>
+                                                </section>
+                                                <section class="product-price">
+                                                    <p class="price-container">
+                                                        60000<br /> تومان
+                                                    </p>
+
+                                                </section>
+                                            </div>
+                                            <div class="add-minu-container">
+                                                <section class="add-remove-basket-main">
+                                                    <div class="input-group">
+                                                        <div class="input-group-text plus-minus-btn-product" readonly>
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                plus-btn">
+                                                                +
+                                                            </a>
+                                                        </div>
+                                                        <input type="number" class="form-control" value="0" readonly
+                                                            placeholder="تعداد" aria-label="Input group
+                                                            example" aria-describedby="btnGroupAddon2" min="0"
+                                                            max="300" />
+                                                        <input type="hidden" value="{$productId}">
+                                                        <div class="input-group-text plus-minus-btn-product">
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                minus-btn">
+                                                                -
+                                                            </a>
+
+                                                        </div>
+                                                    </div>
+                                                </section>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 mb-3">
+                                <div class="card main-page-foodcard">
+                                    <div class="row">
+                                        <div class="col-6 col-md-3 mb-p-0">
+                                            <div class="card-img rounded">
+                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                            </div>
+                                        </div>
+                                        <div class="col-6 col-md-9 mb-p-0">
+                                            <div class="product-content-container">
+                                                <section class="topcontent">
+                                                    <h3>
+                                                        استیک
+                                                       </h3>
+                                                    <p>
+                                                        استیک های خوشمزه
+                                                        </p>
+                                                </section>
+                                                <section class="product-price">
+                                                    <p class="price-container">
+                                                        60000<br /> تومان
+                                                    </p>
+
+                                                </section>
+                                            </div>
+                                            <div class="add-minu-container">
+                                                <section class="add-remove-basket-main">
+                                                    <div class="input-group">
+                                                        <div class="input-group-text plus-minus-btn-product" readonly>
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                plus-btn">
+                                                                +
+                                                            </a>
+                                                        </div>
+                                                        <input type="number" class="form-control" value="0" readonly
+                                                            placeholder="تعداد" aria-label="Input group
+                                                            example" aria-describedby="btnGroupAddon2" min="0"
+                                                            max="300" />
+                                                        <input type="hidden" value="{$productId}">
+                                                        <div class="input-group-text plus-minus-btn-product">
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                minus-btn">
+                                                                -
+                                                            </a>
+
+                                                        </div>
+                                                    </div>
+                                                </section>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 mb-3">
+                                <div class="card main-page-foodcard">
+                                    <div class="row">
+                                        <div class="col-6 col-md-3 mb-p-0">
+                                            <div class="card-img rounded">
+                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                            </div>
+                                        </div>
+                                        <div class="col-6 col-md-9 mb-p-0">
+                                            <div class="product-content-container">
+                                                <section class="topcontent">
+                                                    <h3>
+                                                        استیک
+                                                       </h3>
+                                                    <p>
+                                                        استیک های خوشمزه
+                                                        </p>
+                                                </section>
+                                                <section class="product-price">
+                                                    <p class="price-container">
+                                                        60000<br /> تومان
+                                                    </p>
+
+                                                </section>
+                                            </div>
+                                            <div class="add-minu-container">
+                                                <section class="add-remove-basket-main">
+                                                    <div class="input-group">
+                                                        <div class="input-group-text plus-minus-btn-product" readonly>
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                plus-btn">
+                                                                +
+                                                            </a>
+                                                        </div>
+                                                        <input type="number" class="form-control" value="0" readonly
+                                                            placeholder="تعداد" aria-label="Input group
+                                                            example" aria-describedby="btnGroupAddon2" min="0"
+                                                            max="300" />
+                                                        <input type="hidden" value="{$productId}">
+                                                        <div class="input-group-text plus-minus-btn-product">
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                minus-btn">
+                                                                -
+                                                            </a>
+
+                                                        </div>
+                                                    </div>
+                                                </section>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 mb-3">
+                                <div class="card main-page-foodcard">
+                                    <div class="row">
+                                        <div class="col-6 col-md-3 mb-p-0">
+                                            <div class="card-img rounded">
+                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                            </div>
+                                        </div>
+                                        <div class="col-6 col-md-9 mb-p-0">
+                                            <div class="product-content-container">
+                                                <section class="topcontent">
+                                                    <h3>
+                                                        استیک
+                                                       </h3>
+                                                    <p>
+                                                        استیک های خوشمزه
+                                                        </p>
+                                                </section>
+                                                <section class="product-price">
+                                                    <p class="price-container">
+                                                        60000<br /> تومان
+                                                    </p>
+
+                                                </section>
+                                            </div>
+                                            <div class="add-minu-container">
+                                                <section class="add-remove-basket-main">
+                                                    <div class="input-group">
+                                                        <div class="input-group-text plus-minus-btn-product" readonly>
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                plus-btn">
+                                                                +
+                                                            </a>
+                                                        </div>
+                                                        <input type="number" class="form-control" value="0" readonly
+                                                            placeholder="تعداد" aria-label="Input group
+                                                            example" aria-describedby="btnGroupAddon2" min="0"
+                                                            max="300" />
+                                                        <input type="hidden" value="{$productId}">
+                                                        <div class="input-group-text plus-minus-btn-product">
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                minus-btn">
+                                                                -
+                                                            </a>
+
+                                                        </div>
+                                                    </div>
+                                                </section>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 mb-3">
+                                <div class="card main-page-foodcard">
+                                    <div class="row">
+                                        <div class="col-6 col-md-3 mb-p-0">
+                                            <div class="card-img rounded">
+                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                            </div>
+                                        </div>
+                                        <div class="col-6 col-md-9 mb-p-0">
+                                            <div class="product-content-container">
+                                                <section class="topcontent">
+                                                    <h3>
+                                                        استیک
+                                                       </h3>
+                                                    <p>
+                                                        استیک های خوشمزه
+                                                        </p>
+                                                </section>
+                                                <section class="product-price">
+                                                    <p class="price-container">
+                                                        60000<br /> تومان
+                                                    </p>
+
+                                                </section>
+                                            </div>
+                                            <div class="add-minu-container">
+                                                <section class="add-remove-basket-main">
+                                                    <div class="input-group">
+                                                        <div class="input-group-text plus-minus-btn-product" readonly>
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                plus-btn">
+                                                                +
+                                                            </a>
+                                                        </div>
+                                                        <input type="number" class="form-control" value="0" readonly
+                                                            placeholder="تعداد" aria-label="Input group
+                                                            example" aria-describedby="btnGroupAddon2" min="0"
+                                                            max="300" />
+                                                        <input type="hidden" value="{$productId}">
+                                                        <div class="input-group-text plus-minus-btn-product">
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                minus-btn">
+                                                                -
+                                                            </a>
+
+                                                        </div>
+                                                    </div>
+                                                </section>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </section>
+            <section id="esperso-milk1" class="main-product-cat-section">
+                <section class="main-title">
+                    <img src="./assets/images/back-cat-1.png" class="w-100" alt="{$firstProductCat}" class="w-100">
+                </section>
+                <div class="xs-px-0 md-px-3">
+                    <section class="container">
+                        <div class="row">
+                            <div class="col-12 col-md-6 mb-3">
+                                <div class="card main-page-foodcard">
+                                    <div class="row">
+                                        <div class="col-6 col-md-3 mb-p-0">
+                                            <div class="card-img rounded">
+                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                            </div>
+                                        </div>
+                                        <div class="col-6 col-md-9 mb-p-0">
+                                            <div class="product-content-container">
+                                                <section class="topcontent">
+                                                    <h3>
+                                                        استیک
+                                                       </h3>
+                                                    <p>
+                                                        استیک های خوشمزه
+                                                        </p>
+                                                </section>
+                                                <section class="product-price">
+                                                    <p class="price-container">
+                                                        60000<br /> تومان
+                                                    </p>
+
+                                                </section>
+                                            </div>
+                                            <div class="add-minu-container">
+                                                <section class="add-remove-basket-main">
+                                                    <div class="input-group">
+                                                        <div class="input-group-text plus-minus-btn-product" readonly>
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                plus-btn">
+                                                                +
+                                                            </a>
+                                                        </div>
+                                                        <input type="number" class="form-control" value="0" readonly
+                                                            placeholder="تعداد" aria-label="Input group
+                                                            example" aria-describedby="btnGroupAddon2" min="0"
+                                                            max="300" />
+                                                        <input type="hidden" value="{$productId}">
+                                                        <div class="input-group-text plus-minus-btn-product">
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                minus-btn">
+                                                                -
+                                                            </a>
+
+                                                        </div>
+                                                    </div>
+                                                </section>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 mb-3">
+                                <div class="card main-page-foodcard">
+                                    <div class="row">
+                                        <div class="col-6 col-md-3 mb-p-0">
+                                            <div class="card-img rounded">
+                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                            </div>
+                                        </div>
+                                        <div class="col-6 col-md-9 mb-p-0">
+                                            <div class="product-content-container">
+                                                <section class="topcontent">
+                                                    <h3>
+                                                        استیک
+                                                       </h3>
+                                                    <p>
+                                                        استیک های خوشمزه
+                                                        </p>
+                                                </section>
+                                                <section class="product-price">
+                                                    <p class="price-container">
+                                                        60000<br /> تومان
+                                                    </p>
+
+                                                </section>
+                                            </div>
+                                            <div class="add-minu-container">
+                                                <section class="add-remove-basket-main">
+                                                    <div class="input-group">
+                                                        <div class="input-group-text plus-minus-btn-product" readonly>
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                plus-btn">
+                                                                +
+                                                            </a>
+                                                        </div>
+                                                        <input type="number" class="form-control" value="0" readonly
+                                                            placeholder="تعداد" aria-label="Input group
+                                                            example" aria-describedby="btnGroupAddon2" min="0"
+                                                            max="300" />
+                                                        <input type="hidden" value="{$productId}">
+                                                        <div class="input-group-text plus-minus-btn-product">
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                minus-btn">
+                                                                -
+                                                            </a>
+
+                                                        </div>
+                                                    </div>
+                                                </section>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 mb-3">
+                                <div class="card main-page-foodcard">
+                                    <div class="row">
+                                        <div class="col-6 col-md-3 mb-p-0">
+                                            <div class="card-img rounded">
+                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                            </div>
+                                        </div>
+                                        <div class="col-6 col-md-9 mb-p-0">
+                                            <div class="product-content-container">
+                                                <section class="topcontent">
+                                                    <h3>
+                                                        استیک
+                                                       </h3>
+                                                    <p>
+                                                        استیک های خوشمزه
+                                                        </p>
+                                                </section>
+                                                <section class="product-price">
+                                                    <p class="price-container">
+                                                        60000<br /> تومان
+                                                    </p>
+
+                                                </section>
+                                            </div>
+                                            <div class="add-minu-container">
+                                                <section class="add-remove-basket-main">
+                                                    <div class="input-group">
+                                                        <div class="input-group-text plus-minus-btn-product" readonly>
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                plus-btn">
+                                                                +
+                                                            </a>
+                                                        </div>
+                                                        <input type="number" class="form-control" value="0" readonly
+                                                            placeholder="تعداد" aria-label="Input group
+                                                            example" aria-describedby="btnGroupAddon2" min="0"
+                                                            max="300" />
+                                                        <input type="hidden" value="{$productId}">
+                                                        <div class="input-group-text plus-minus-btn-product">
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                minus-btn">
+                                                                -
+                                                            </a>
+
+                                                        </div>
+                                                    </div>
+                                                </section>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 mb-3">
+                                <div class="card main-page-foodcard">
+                                    <div class="row">
+                                        <div class="col-6 col-md-3 mb-p-0">
+                                            <div class="card-img rounded">
+                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                            </div>
+                                        </div>
+                                        <div class="col-6 col-md-9 mb-p-0">
+                                            <div class="product-content-container">
+                                                <section class="topcontent">
+                                                    <h3>
+                                                        استیک
+                                                       </h3>
+                                                    <p>
+                                                        استیک های خوشمزه
+                                                        </p>
+                                                </section>
+                                                <section class="product-price">
+                                                    <p class="price-container">
+                                                        60000<br /> تومان
+                                                    </p>
+
+                                                </section>
+                                            </div>
+                                            <div class="add-minu-container">
+                                                <section class="add-remove-basket-main">
+                                                    <div class="input-group">
+                                                        <div class="input-group-text plus-minus-btn-product" readonly>
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                plus-btn">
+                                                                +
+                                                            </a>
+                                                        </div>
+                                                        <input type="number" class="form-control" value="0" readonly
+                                                            placeholder="تعداد" aria-label="Input group
+                                                            example" aria-describedby="btnGroupAddon2" min="0"
+                                                            max="300" />
+                                                        <input type="hidden" value="{$productId}">
+                                                        <div class="input-group-text plus-minus-btn-product">
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                minus-btn">
+                                                                -
+                                                            </a>
+
+                                                        </div>
+                                                    </div>
+                                                </section>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 mb-3">
+                                <div class="card main-page-foodcard">
+                                    <div class="row">
+                                        <div class="col-6 col-md-3 mb-p-0">
+                                            <div class="card-img rounded">
+                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                            </div>
+                                        </div>
+                                        <div class="col-6 col-md-9 mb-p-0">
+                                            <div class="product-content-container">
+                                                <section class="topcontent">
+                                                    <h3>
+                                                        استیک
+                                                       </h3>
+                                                    <p>
+                                                        استیک های خوشمزه
+                                                        </p>
+                                                </section>
+                                                <section class="product-price">
+                                                    <p class="price-container">
+                                                        60000<br /> تومان
+                                                    </p>
+
+                                                </section>
+                                            </div>
+                                            <div class="add-minu-container">
+                                                <section class="add-remove-basket-main">
+                                                    <div class="input-group">
+                                                        <div class="input-group-text plus-minus-btn-product" readonly>
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                plus-btn">
+                                                                +
+                                                            </a>
+                                                        </div>
+                                                        <input type="number" class="form-control" value="0" readonly
+                                                            placeholder="تعداد" aria-label="Input group
+                                                            example" aria-describedby="btnGroupAddon2" min="0"
+                                                            max="300" />
+                                                        <input type="hidden" value="{$productId}">
+                                                        <div class="input-group-text plus-minus-btn-product">
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                minus-btn">
+                                                                -
+                                                            </a>
+
+                                                        </div>
+                                                    </div>
+                                                </section>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 mb-3">
+                                <div class="card main-page-foodcard">
+                                    <div class="row">
+                                        <div class="col-6 col-md-3 mb-p-0">
+                                            <div class="card-img rounded">
+                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                            </div>
+                                        </div>
+                                        <div class="col-6 col-md-9 mb-p-0">
+                                            <div class="product-content-container">
+                                                <section class="topcontent">
+                                                    <h3>
+                                                        استیک
+                                                       </h3>
+                                                    <p>
+                                                        استیک های خوشمزه
+                                                        </p>
+                                                </section>
+                                                <section class="product-price">
+                                                    <p class="price-container">
+                                                        60000<br /> تومان
+                                                    </p>
+
+                                                </section>
+                                            </div>
+                                            <div class="add-minu-container">
+                                                <section class="add-remove-basket-main">
+                                                    <div class="input-group">
+                                                        <div class="input-group-text plus-minus-btn-product" readonly>
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                plus-btn">
+                                                                +
+                                                            </a>
+                                                        </div>
+                                                        <input type="number" class="form-control" value="0" readonly
+                                                            placeholder="تعداد" aria-label="Input group
+                                                            example" aria-describedby="btnGroupAddon2" min="0"
+                                                            max="300" />
+                                                        <input type="hidden" value="{$productId}">
+                                                        <div class="input-group-text plus-minus-btn-product">
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                minus-btn">
+                                                                -
+                                                            </a>
+
+                                                        </div>
+                                                    </div>
+                                                </section>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </section>
+            <section id="esperso-milk1" class="main-product-cat-section">
+                <section class="main-title">
+                    <img src="./assets/images/back-cat-1.png" class="w-100" alt="{$firstProductCat}" class="w-100">
+                </section>
+                <div class="xs-px-0 md-px-3">
+                    <section class="container">
+                        <div class="row">
+                            <div class="col-12 col-md-6 mb-3">
+                                <div class="card main-page-foodcard">
+                                    <div class="row">
+                                        <div class="col-6 col-md-3 mb-p-0">
+                                            <div class="card-img rounded">
+                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                            </div>
+                                        </div>
+                                        <div class="col-6 col-md-9 mb-p-0">
+                                            <div class="product-content-container">
+                                                <section class="topcontent">
+                                                    <h3>
+                                                        استیک
+                                                       </h3>
+                                                    <p>
+                                                        استیک های خوشمزه
+                                                        </p>
+                                                </section>
+                                                <section class="product-price">
+                                                    <p class="price-container">
+                                                        60000<br /> تومان
+                                                    </p>
+
+                                                </section>
+                                            </div>
+                                            <div class="add-minu-container">
+                                                <section class="add-remove-basket-main">
+                                                    <div class="input-group">
+                                                        <div class="input-group-text plus-minus-btn-product" readonly>
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                plus-btn">
+                                                                +
+                                                            </a>
+                                                        </div>
+                                                        <input type="number" class="form-control" value="0" readonly
+                                                            placeholder="تعداد" aria-label="Input group
+                                                            example" aria-describedby="btnGroupAddon2" min="0"
+                                                            max="300" />
+                                                        <input type="hidden" value="{$productId}">
+                                                        <div class="input-group-text plus-minus-btn-product">
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                minus-btn">
+                                                                -
+                                                            </a>
+
+                                                        </div>
+                                                    </div>
+                                                </section>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 mb-3">
+                                <div class="card main-page-foodcard">
+                                    <div class="row">
+                                        <div class="col-6 col-md-3 mb-p-0">
+                                            <div class="card-img rounded">
+                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                            </div>
+                                        </div>
+                                        <div class="col-6 col-md-9 mb-p-0">
+                                            <div class="product-content-container">
+                                                <section class="topcontent">
+                                                    <h3>
+                                                        استیک
+                                                       </h3>
+                                                    <p>
+                                                        استیک های خوشمزه
+                                                        </p>
+                                                </section>
+                                                <section class="product-price">
+                                                    <p class="price-container">
+                                                        60000<br /> تومان
+                                                    </p>
+
+                                                </section>
+                                            </div>
+                                            <div class="add-minu-container">
+                                                <section class="add-remove-basket-main">
+                                                    <div class="input-group">
+                                                        <div class="input-group-text plus-minus-btn-product" readonly>
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                plus-btn">
+                                                                +
+                                                            </a>
+                                                        </div>
+                                                        <input type="number" class="form-control" value="0" readonly
+                                                            placeholder="تعداد" aria-label="Input group
+                                                            example" aria-describedby="btnGroupAddon2" min="0"
+                                                            max="300" />
+                                                        <input type="hidden" value="{$productId}">
+                                                        <div class="input-group-text plus-minus-btn-product">
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                minus-btn">
+                                                                -
+                                                            </a>
+
+                                                        </div>
+                                                    </div>
+                                                </section>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 mb-3">
+                                <div class="card main-page-foodcard">
+                                    <div class="row">
+                                        <div class="col-6 col-md-3 mb-p-0">
+                                            <div class="card-img rounded">
+                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                            </div>
+                                        </div>
+                                        <div class="col-6 col-md-9 mb-p-0">
+                                            <div class="product-content-container">
+                                                <section class="topcontent">
+                                                    <h3>
+                                                        استیک
+                                                       </h3>
+                                                    <p>
+                                                        استیک های خوشمزه
+                                                        </p>
+                                                </section>
+                                                <section class="product-price">
+                                                    <p class="price-container">
+                                                        60000<br /> تومان
+                                                    </p>
+
+                                                </section>
+                                            </div>
+                                            <div class="add-minu-container">
+                                                <section class="add-remove-basket-main">
+                                                    <div class="input-group">
+                                                        <div class="input-group-text plus-minus-btn-product" readonly>
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                plus-btn">
+                                                                +
+                                                            </a>
+                                                        </div>
+                                                        <input type="number" class="form-control" value="0" readonly
+                                                            placeholder="تعداد" aria-label="Input group
+                                                            example" aria-describedby="btnGroupAddon2" min="0"
+                                                            max="300" />
+                                                        <input type="hidden" value="{$productId}">
+                                                        <div class="input-group-text plus-minus-btn-product">
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                minus-btn">
+                                                                -
+                                                            </a>
+
+                                                        </div>
+                                                    </div>
+                                                </section>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 mb-3">
+                                <div class="card main-page-foodcard">
+                                    <div class="row">
+                                        <div class="col-6 col-md-3 mb-p-0">
+                                            <div class="card-img rounded">
+                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                            </div>
+                                        </div>
+                                        <div class="col-6 col-md-9 mb-p-0">
+                                            <div class="product-content-container">
+                                                <section class="topcontent">
+                                                    <h3>
+                                                        استیک
+                                                       </h3>
+                                                    <p>
+                                                        استیک های خوشمزه
+                                                        </p>
+                                                </section>
+                                                <section class="product-price">
+                                                    <p class="price-container">
+                                                        60000<br /> تومان
+                                                    </p>
+
+                                                </section>
+                                            </div>
+                                            <div class="add-minu-container">
+                                                <section class="add-remove-basket-main">
+                                                    <div class="input-group">
+                                                        <div class="input-group-text plus-minus-btn-product" readonly>
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                plus-btn">
+                                                                +
+                                                            </a>
+                                                        </div>
+                                                        <input type="number" class="form-control" value="0" readonly
+                                                            placeholder="تعداد" aria-label="Input group
+                                                            example" aria-describedby="btnGroupAddon2" min="0"
+                                                            max="300" />
+                                                        <input type="hidden" value="{$productId}">
+                                                        <div class="input-group-text plus-minus-btn-product">
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                minus-btn">
+                                                                -
+                                                            </a>
+
+                                                        </div>
+                                                    </div>
+                                                </section>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 mb-3">
+                                <div class="card main-page-foodcard">
+                                    <div class="row">
+                                        <div class="col-6 col-md-3 mb-p-0">
+                                            <div class="card-img rounded">
+                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                            </div>
+                                        </div>
+                                        <div class="col-6 col-md-9 mb-p-0">
+                                            <div class="product-content-container">
+                                                <section class="topcontent">
+                                                    <h3>
+                                                        استیک
+                                                       </h3>
+                                                    <p>
+                                                        استیک های خوشمزه
+                                                        </p>
+                                                </section>
+                                                <section class="product-price">
+                                                    <p class="price-container">
+                                                        60000<br /> تومان
+                                                    </p>
+
+                                                </section>
+                                            </div>
+                                            <div class="add-minu-container">
+                                                <section class="add-remove-basket-main">
+                                                    <div class="input-group">
+                                                        <div class="input-group-text plus-minus-btn-product" readonly>
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                plus-btn">
+                                                                +
+                                                            </a>
+                                                        </div>
+                                                        <input type="number" class="form-control" value="0" readonly
+                                                            placeholder="تعداد" aria-label="Input group
+                                                            example" aria-describedby="btnGroupAddon2" min="0"
+                                                            max="300" />
+                                                        <input type="hidden" value="{$productId}">
+                                                        <div class="input-group-text plus-minus-btn-product">
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                minus-btn">
+                                                                -
+                                                            </a>
+
+                                                        </div>
+                                                    </div>
+                                                </section>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 mb-3">
+                                <div class="card main-page-foodcard">
+                                    <div class="row">
+                                        <div class="col-6 col-md-3 mb-p-0">
+                                            <div class="card-img rounded">
+                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                            </div>
+                                        </div>
+                                        <div class="col-6 col-md-9 mb-p-0">
+                                            <div class="product-content-container">
+                                                <section class="topcontent">
+                                                    <h3>
+                                                        استیک
+                                                       </h3>
+                                                    <p>
+                                                        استیک های خوشمزه
+                                                        </p>
+                                                </section>
+                                                <section class="product-price">
+                                                    <p class="price-container">
+                                                        60000<br /> تومان
+                                                    </p>
+
+                                                </section>
+                                            </div>
+                                            <div class="add-minu-container">
+                                                <section class="add-remove-basket-main">
+                                                    <div class="input-group">
+                                                        <div class="input-group-text plus-minus-btn-product" readonly>
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                plus-btn">
+                                                                +
+                                                            </a>
+                                                        </div>
+                                                        <input type="number" class="form-control" value="0" readonly
+                                                            placeholder="تعداد" aria-label="Input group
+                                                            example" aria-describedby="btnGroupAddon2" min="0"
+                                                            max="300" />
+                                                        <input type="hidden" value="{$productId}">
+                                                        <div class="input-group-text plus-minus-btn-product">
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                minus-btn">
+                                                                -
+                                                            </a>
+
+                                                        </div>
+                                                    </div>
+                                                </section>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </section>
+            <section id="esperso-milk1" class="main-product-cat-section">
+                <section class="main-title">
+                    <img src="./assets/images/back-cat-1.png" class="w-100" alt="{$firstProductCat}" class="w-100">
+                </section>
+                <div class="xs-px-0 md-px-3">
+                    <section class="container">
+                        <div class="row">
+                            <div class="col-12 col-md-6 mb-3">
+                                <div class="card main-page-foodcard">
+                                    <div class="row">
+                                        <div class="col-6 col-md-3 mb-p-0">
+                                            <div class="card-img rounded">
+                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                            </div>
+                                        </div>
+                                        <div class="col-6 col-md-9 mb-p-0">
+                                            <div class="product-content-container">
+                                                <section class="topcontent">
+                                                    <h3>
+                                                        استیک
+                                                       </h3>
+                                                    <p>
+                                                        استیک های خوشمزه
+                                                        </p>
+                                                </section>
+                                                <section class="product-price">
+                                                    <p class="price-container">
+                                                        60000<br /> تومان
+                                                    </p>
+
+                                                </section>
+                                            </div>
+                                            <div class="add-minu-container">
+                                                <section class="add-remove-basket-main">
+                                                    <div class="input-group">
+                                                        <div class="input-group-text plus-minus-btn-product" readonly>
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                plus-btn">
+                                                                +
+                                                            </a>
+                                                        </div>
+                                                        <input type="number" class="form-control" value="0" readonly
+                                                            placeholder="تعداد" aria-label="Input group
+                                                            example" aria-describedby="btnGroupAddon2" min="0"
+                                                            max="300" />
+                                                        <input type="hidden" value="{$productId}">
+                                                        <div class="input-group-text plus-minus-btn-product">
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                minus-btn">
+                                                                -
+                                                            </a>
+
+                                                        </div>
+                                                    </div>
+                                                </section>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 mb-3">
+                                <div class="card main-page-foodcard">
+                                    <div class="row">
+                                        <div class="col-6 col-md-3 mb-p-0">
+                                            <div class="card-img rounded">
+                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                            </div>
+                                        </div>
+                                        <div class="col-6 col-md-9 mb-p-0">
+                                            <div class="product-content-container">
+                                                <section class="topcontent">
+                                                    <h3>
+                                                        استیک
+                                                       </h3>
+                                                    <p>
+                                                        استیک های خوشمزه
+                                                        </p>
+                                                </section>
+                                                <section class="product-price">
+                                                    <p class="price-container">
+                                                        60000<br /> تومان
+                                                    </p>
+
+                                                </section>
+                                            </div>
+                                            <div class="add-minu-container">
+                                                <section class="add-remove-basket-main">
+                                                    <div class="input-group">
+                                                        <div class="input-group-text plus-minus-btn-product" readonly>
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                plus-btn">
+                                                                +
+                                                            </a>
+                                                        </div>
+                                                        <input type="number" class="form-control" value="0" readonly
+                                                            placeholder="تعداد" aria-label="Input group
+                                                            example" aria-describedby="btnGroupAddon2" min="0"
+                                                            max="300" />
+                                                        <input type="hidden" value="{$productId}">
+                                                        <div class="input-group-text plus-minus-btn-product">
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                minus-btn">
+                                                                -
+                                                            </a>
+
+                                                        </div>
+                                                    </div>
+                                                </section>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 mb-3">
+                                <div class="card main-page-foodcard">
+                                    <div class="row">
+                                        <div class="col-6 col-md-3 mb-p-0">
+                                            <div class="card-img rounded">
+                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                            </div>
+                                        </div>
+                                        <div class="col-6 col-md-9 mb-p-0">
+                                            <div class="product-content-container">
+                                                <section class="topcontent">
+                                                    <h3>
+                                                        استیک
+                                                       </h3>
+                                                    <p>
+                                                        استیک های خوشمزه
+                                                        </p>
+                                                </section>
+                                                <section class="product-price">
+                                                    <p class="price-container">
+                                                        60000<br /> تومان
+                                                    </p>
+
+                                                </section>
+                                            </div>
+                                            <div class="add-minu-container">
+                                                <section class="add-remove-basket-main">
+                                                    <div class="input-group">
+                                                        <div class="input-group-text plus-minus-btn-product" readonly>
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                plus-btn">
+                                                                +
+                                                            </a>
+                                                        </div>
+                                                        <input type="number" class="form-control" value="0" readonly
+                                                            placeholder="تعداد" aria-label="Input group
+                                                            example" aria-describedby="btnGroupAddon2" min="0"
+                                                            max="300" />
+                                                        <input type="hidden" value="{$productId}">
+                                                        <div class="input-group-text plus-minus-btn-product">
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                minus-btn">
+                                                                -
+                                                            </a>
+
+                                                        </div>
+                                                    </div>
+                                                </section>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 mb-3">
+                                <div class="card main-page-foodcard">
+                                    <div class="row">
+                                        <div class="col-6 col-md-3 mb-p-0">
+                                            <div class="card-img rounded">
+                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                            </div>
+                                        </div>
+                                        <div class="col-6 col-md-9 mb-p-0">
+                                            <div class="product-content-container">
+                                                <section class="topcontent">
+                                                    <h3>
+                                                        استیک
+                                                       </h3>
+                                                    <p>
+                                                        استیک های خوشمزه
+                                                        </p>
+                                                </section>
+                                                <section class="product-price">
+                                                    <p class="price-container">
+                                                        60000<br /> تومان
+                                                    </p>
+
+                                                </section>
+                                            </div>
+                                            <div class="add-minu-container">
+                                                <section class="add-remove-basket-main">
+                                                    <div class="input-group">
+                                                        <div class="input-group-text plus-minus-btn-product" readonly>
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                plus-btn">
+                                                                +
+                                                            </a>
+                                                        </div>
+                                                        <input type="number" class="form-control" value="0" readonly
+                                                            placeholder="تعداد" aria-label="Input group
+                                                            example" aria-describedby="btnGroupAddon2" min="0"
+                                                            max="300" />
+                                                        <input type="hidden" value="{$productId}">
+                                                        <div class="input-group-text plus-minus-btn-product">
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                minus-btn">
+                                                                -
+                                                            </a>
+
+                                                        </div>
+                                                    </div>
+                                                </section>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 mb-3">
+                                <div class="card main-page-foodcard">
+                                    <div class="row">
+                                        <div class="col-6 col-md-3 mb-p-0">
+                                            <div class="card-img rounded">
+                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                            </div>
+                                        </div>
+                                        <div class="col-6 col-md-9 mb-p-0">
+                                            <div class="product-content-container">
+                                                <section class="topcontent">
+                                                    <h3>
+                                                        استیک
+                                                       </h3>
+                                                    <p>
+                                                        استیک های خوشمزه
+                                                        </p>
+                                                </section>
+                                                <section class="product-price">
+                                                    <p class="price-container">
+                                                        60000<br /> تومان
+                                                    </p>
+
+                                                </section>
+                                            </div>
+                                            <div class="add-minu-container">
+                                                <section class="add-remove-basket-main">
+                                                    <div class="input-group">
+                                                        <div class="input-group-text plus-minus-btn-product" readonly>
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                plus-btn">
+                                                                +
+                                                            </a>
+                                                        </div>
+                                                        <input type="number" class="form-control" value="0" readonly
+                                                            placeholder="تعداد" aria-label="Input group
+                                                            example" aria-describedby="btnGroupAddon2" min="0"
+                                                            max="300" />
+                                                        <input type="hidden" value="{$productId}">
+                                                        <div class="input-group-text plus-minus-btn-product">
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                minus-btn">
+                                                                -
+                                                            </a>
+
+                                                        </div>
+                                                    </div>
+                                                </section>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 mb-3">
+                                <div class="card main-page-foodcard">
+                                    <div class="row">
+                                        <div class="col-6 col-md-3 mb-p-0">
+                                            <div class="card-img rounded">
+                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                            </div>
+                                        </div>
+                                        <div class="col-6 col-md-9 mb-p-0">
+                                            <div class="product-content-container">
+                                                <section class="topcontent">
+                                                    <h3>
+                                                        استیک
+                                                       </h3>
+                                                    <p>
+                                                        استیک های خوشمزه
+                                                        </p>
+                                                </section>
+                                                <section class="product-price">
+                                                    <p class="price-container">
+                                                        60000<br /> تومان
+                                                    </p>
+
+                                                </section>
+                                            </div>
+                                            <div class="add-minu-container">
+                                                <section class="add-remove-basket-main">
+                                                    <div class="input-group">
+                                                        <div class="input-group-text plus-minus-btn-product" readonly>
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                plus-btn">
+                                                                +
+                                                            </a>
+                                                        </div>
+                                                        <input type="number" class="form-control" value="0" readonly
+                                                            placeholder="تعداد" aria-label="Input group
+                                                            example" aria-describedby="btnGroupAddon2" min="0"
+                                                            max="300" />
+                                                        <input type="hidden" value="{$productId}">
+                                                        <div class="input-group-text plus-minus-btn-product">
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                minus-btn">
+                                                                -
+                                                            </a>
+
+                                                        </div>
+                                                    </div>
+                                                </section>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </section>
+        </div>
+    </main>
+    <footer class="site-info text-center p-0 main-page-footer">
+        <a href="https://github.com/samanbalahang/" target="_blank" id="siteInfo" class="text-center text-white font-1">
+            طراحی و توسعه توسط سامان بالاهنگ
+        </a>
+    </footer>
+    <footer>
+        <div id="loading">
+            <p class="text-center">
+                <img src="./assets/images/loading.gif" alt="loading" class="w-100">
+                <br>
+                لطفا منتظر بمانید...
+            </p>
+        </div>
+        <div class="full-menu-container d-none">
+            <i class="fas fa-arrow-circle-right"></i>
+        </div>
+        <div id="mobileMenuContainer" class="d-none">
+
+
+        </div>
+        <div id="all-pruduct-cat" class="all-pruduct-cat sec-bg-color d-none">
+            <div class="d-flex justify-content-center align-items-center close-container">
+                <i class="fas fa-times close" id="close"></i>
+            </div>
+            <div class="row w-100 m-auto">
+                <div id="cat-number-<?=$number?>"
+                    class="border border-dark rounded cursor-pointer col-3 d-flex flex-column justify-contenet-center align-items-center">
+                    <p class="product-icon">
+                        <img src="assets/images/steak.png" alt="steak" class="w-100">
+                    </p>
+                    <p class="product-icon-txt">
+                        استیک
+                    </p>
+                </div>
+
+            </div>
+        </div>
+        <div id="headChef">
+            <div class="cart-number-container">
+                <span>
+                    0
+            </div>
+            <img src="./assets/images/tray.png" alt="گارسون رستوران داینو" class="w-100">
+            <p class="end-order">
+                پایان سفارش
+            </p>
+        </div>
+        <!-- <div id="swipHand">
+    <img src="./assets/images/hand-swipe.gif" alt="اسلایدر کافه داینو" class="w-100">
+
+</div>   -->
+    </footer>
+    <script src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/mdb.min.js"></script>
+    <script src="./assets/js/all.min.js"></script>
+    <script src="./assets/js/swiper-bundle.min.js"></script>
+    <script src="./assets/js/sweetalert2.all.min.js"></script>
+    <script src="./assets/js/script.js"></script>
+</body>
+
+</html>
