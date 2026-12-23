@@ -13,50 +13,22 @@
     <link rel="stylesheet" href="./assets/css/animate.css">
     <link rel="stylesheet" href="./assets/css/sweetalert2.min.css">
     <link rel="stylesheet" href="./assets/css/style.css">
-    <style>
-        /* .myslider-content{
-        width: 100%;
-        height: 400px;
-        display: flex;
-        justify-content: center !important;
-        align-items: center !important;
-        background: url("<?php //echo esc_url( home_url( '/' ) ); ?>wp-content/themes//assets/images/slider.jpg");
-        background-size: cover;
-        background-repeat: no-repeat;
-        color:white;
-    }
-    .myslider-content h1{
-        color:white;
-    } */
-    </style>
-
 </head>
 
 
-<body>
-    
-    <div class="swiper hiroSwiper">
+<body class="estedad">
+    <div class="swiper hiroSwiper" id="hiro">
         <div class="swiper-wrapper">
-            <div class="swiper-slide"><img src="assets/images/slider.jpg" alt="slide"></div>
-            <div class="swiper-slide"><img src="assets/images/slider.jpg" alt="slide"></div>
-            <div class="swiper-slide"><img src="assets/images/slider.jpg" alt="slide"></div>
-            <div class="swiper-slide"><img src="assets/images/slider.jpg" alt="slide"></div>
-            <div class="swiper-slide"><img src="assets/images/slider.jpg" alt="slide"></div>
-            <div class="swiper-slide"><img src="assets/images/slider.jpg" alt="slide"></div>
-            <div class="swiper-slide"><img src="assets/images/slider.jpg" alt="slide"></div>
-            <div class="swiper-slide"><img src="assets/images/slider.jpg" alt="slide"></div>
-            <div class="swiper-slide"><img src="assets/images/slider.jpg" alt="slide"></div>
+            <div class="swiper-slide"><img src="assets/images/02_result_result.webp" alt="slide"></div>
+            <div class="swiper-slide"><img src="assets/images/03_result_result.webp" alt="slide"></div>
+            <div class="swiper-slide"><img src="assets/images/slider_result_result.webp" alt="slide"></div>
         </div>
         <div class="swiper-button-next"></div>
         <div class="swiper-button-prev"></div>
     </div>
 
-    <section id="slider">
-        <div class="myslider-content">
 
-        </div>
-    </section>
-    <header class="sec-bg-color">
+    <header class="sec-bg-color" id="theheader">
         <section class="superheader px-3">
             <section id="menu">
                 <div class="d-block d-xl-none mobileMenu">
@@ -76,98 +48,70 @@
                 </div>
                 <div class="d-none d-xl-flex justify-content-between align-items-center desktop">
                     <ul>
-                        <li><a href="#">لورم</a></li>
-                        <li><a href="#">لورم</a></li>
-                        <li><a href="#">لورم</a></li>
-                        <li><a href="#">لورم</a></li>
-                        <li><a href="#">لورم</a></li>
+                        <li><a href="#">خانه</a></li>
+                        <li><a href="#">درباره ما</a></li>
+                        <li><a href="#">تماس با ما</a></li>
                     </ul>
                     <ul>
-                        <li><a href="#">لورم</a></li>
-                        <li><a href="#">لورم</a></li>
-                        <li><a href="#">لورم</a></li>
-                        <li><a href="#">لورم</a></li>
-                        <li><a href="#">لورم</a></li>
+                        <li><a href="#">سفارش آنلاین</a></li>
+                        <li><a href="#">رزرو میز</a></li>
+                        <li><a href="#">رزرو جشن</a></li>
+                        <li><a href="#">رزرو موزیک</a></li>
                     </ul>
                 </div>
             </section>
             <h1 class="text-center m-auto iransance d-block d-sm-block d-lg-none">
-                رشتوران داینو
+                رستوران داینو
             </h1>
             <section id="cat-icon" class="d-block d-xl-none mobileMenu  cursor-pointer">
                 <ul>
                     <li>
-                        <img src="./assets/images/menu.png" alt="menu-cat" class="w-100">
+                        <img src="./assets/images/tray_result.webp" alt="menu-cat" class="w-100">
                     </li>
                 </ul>
             </section>
         </section>
         <section class="main-header">
-            <!-- <p class="all-cat-title">
-                <span>
-                   همه دسته بندی ها در یک نگاه
-                </span>
-            </p> -->
-            <section class="swiper-container mySwipercenter">
-                <div class="swiper-wrapper">
-                    <div class="swiper-slide" id="slide-for-top-<?=$id?>">
-                        <div class="product-cat-container" id="top-product-<?=$id?>">
+            <section class="category-list">
+                <div class="flex gap-4 slider-revolver">
+                    <div class="category-item" id="slide-for-top-1">
+                        <div class="product-cat-container">
                             <p class="product-icon">
-                                <img src="assets/images/steak.png" alt="steak" class="w-100">
+                                <img src="assets/images/slide-01_result.webp" alt="steak" class="w-100">
                             </p>
-                            <p class="product-icon-txt">
-                                استیک
-                            </p>
+                            <p class="product-icon-txt">استیک</p>
                         </div>
                     </div>
-                    <div class="swiper-slide" id="slide-for-top-<?=$id?>">
-                        <div class="product-cat-container" id="top-product-<?=$id?>">
+                    <div class="category-item" id="slide-for-top-2">
+                        <div class="product-cat-container">
                             <p class="product-icon">
-                                <img src="assets/images/steak.png" alt="steak" class="w-100">
+                                <img src="assets/images/slide-02_result.webp" alt="steak" class="w-100">
                             </p>
-                            <p class="product-icon-txt">
-                                استیک
-                            </p>
+                            <p class="product-icon-txt">کباب سیخ</p>
                         </div>
                     </div>
-                    <div class="swiper-slide" id="slide-for-top-<?=$id?>">
-                        <div class="product-cat-container" id="top-product-<?=$id?>">
+                    <div class="category-item" id="slide-for-top-3">
+                        <div class="product-cat-container">
                             <p class="product-icon">
-                                <img src="assets/images/steak.png" alt="steak" class="w-100">
+                                <img src="assets/images/slide-03_result.webp" alt="steak" class="w-100">
                             </p>
-                            <p class="product-icon-txt">
-                                استیک
-                            </p>
+                            <p class="product-icon-txt">پلو</p>
                         </div>
                     </div>
-                    <div class="swiper-slide" id="slide-for-top-<?=$id?>">
-                        <div class="product-cat-container" id="top-product-<?=$id?>">
+                    <div class="category-item" id="slide-for-top-4">
+                        <div class="product-cat-container">
                             <p class="product-icon">
-                                <img src="assets/images/steak.png" alt="steak" class="w-100">
+                                <img src="assets/images/slide-04_result.webp" alt="steak" class="w-100">
                             </p>
-                            <p class="product-icon-txt">
-                                استیک
-                            </p>
+                            <p class="product-icon-txt">چلو کباب</p>
                         </div>
                     </div>
-                    <div class="swiper-slide" id="slide-for-top-<?=$id?>">
-                        <div class="product-cat-container" id="top-product-<?=$id?>">
+                    <div class="category-item" id="slide-for-top-5">
+                        <div class="product-cat-container">
                             <p class="product-icon">
-                                <img src="assets/images/steak.png" alt="steak" class="w-100">
+                                <img src="assets/images/slide-05_result.webp" alt="steak" class="w-100">
                             </p>
-                            <p class="product-icon-txt">
-                                استیک
-                            </p>
-                        </div>
-                    </div>
-                    <div class="swiper-slide" id="slide-for-top-<?=$id?>">
-                        <div class="product-cat-container" id="top-product-<?=$id?>">
-                            <p class="product-icon">
-                                <img src="assets/images/steak.png" alt="steak" class="w-100">
-                            </p>
-                            <p class="product-icon-txt">
-                                استیک
-                            </p>
+                            <p class="product-icon-txt">مرغ سخاری</p>
                         </div>
                     </div>
                 </div>
@@ -178,7 +122,8 @@
         <div class="container">
             <section id="esperso-milk1" class="main-product-cat-section">
                 <section class="main-title">
-                    <img src="./assets/images/back-cat-1.png" class="w-100" alt="{$firstProductCat}" class="w-100">
+                    <img src="./assets/images/back-cat-1_result.webp" class="w-100" alt="{$firstProductCat}"
+                        class="w-100">
                 </section>
                 <div class="xs-px-0 md-px-3">
                     <section class="container">
@@ -188,22 +133,22 @@
                                     <div class="row">
                                         <div class="col-6 col-md-3 mb-p-0">
                                             <div class="card-img rounded">
-                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                                <img src="assets/images/ins-01_result.webp" alt="a" class="w-100">
                                             </div>
                                         </div>
                                         <div class="col-6 col-md-9 mb-p-0">
                                             <div class="product-content-container">
                                                 <section class="topcontent">
                                                     <h3>
-                                                        استیک
-                                                       </h3>
+                                                        استیک ریب‌آی
+                                                    </h3>
                                                     <p>
-                                                        استیک های خوشمزه
-                                                        </p>
+                                                        استیک چرب و آبدار
+                                                    </p>
                                                 </section>
                                                 <section class="product-price">
                                                     <p class="price-container">
-                                                        60000<br /> تومان
+                                                        ۲,۳۴۰,۰۰۰<br /> تومان
                                                     </p>
 
                                                 </section>
@@ -241,22 +186,22 @@
                                     <div class="row">
                                         <div class="col-6 col-md-3 mb-p-0">
                                             <div class="card-img rounded">
-                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                                <img src="assets/images/ins-02_result.webp" alt="a" class="w-100">
                                             </div>
                                         </div>
                                         <div class="col-6 col-md-9 mb-p-0">
                                             <div class="product-content-container">
                                                 <section class="topcontent">
                                                     <h3>
-                                                        استیک
-                                                       </h3>
+                                                        نیویورک استیک
+                                                    </h3>
                                                     <p>
-                                                        استیک های خوشمزه
-                                                        </p>
+                                                        استیک بافت متراکم و طعم قوی
+                                                    </p>
                                                 </section>
                                                 <section class="product-price">
                                                     <p class="price-container">
-                                                        60000<br /> تومان
+                                                        ۲,۳۴۰,۰۰۰<br /> تومان
                                                     </p>
 
                                                 </section>
@@ -294,22 +239,22 @@
                                     <div class="row">
                                         <div class="col-6 col-md-3 mb-p-0">
                                             <div class="card-img rounded">
-                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                                <img src="assets/images/ins-03_result.webp" alt="a" class="w-100">
                                             </div>
                                         </div>
                                         <div class="col-6 col-md-9 mb-p-0">
                                             <div class="product-content-container">
                                                 <section class="topcontent">
                                                     <h3>
-                                                        استیک
-                                                       </h3>
+                                                        استیک تی‌بون
+                                                    </h3>
                                                     <p>
-                                                        استیک های خوشمزه
-                                                        </p>
+                                                        استیک با استخوان
+                                                    </p>
                                                 </section>
                                                 <section class="product-price">
                                                     <p class="price-container">
-                                                        60000<br /> تومان
+                                                        ۲,۵۱۰,۰۰۰<br /> تومان
                                                     </p>
 
                                                 </section>
@@ -347,22 +292,22 @@
                                     <div class="row">
                                         <div class="col-6 col-md-3 mb-p-0">
                                             <div class="card-img rounded">
-                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                                <img src="assets/images/ins-03_result.webp" alt="a" class="w-100">
                                             </div>
                                         </div>
                                         <div class="col-6 col-md-9 mb-p-0">
                                             <div class="product-content-container">
                                                 <section class="topcontent">
                                                     <h3>
-                                                        استیک
-                                                       </h3>
+                                                        استیک فیله مینیون
+                                                    </h3>
                                                     <p>
-                                                        استیک های خوشمزه
-                                                        </p>
+                                                        استیک بسیار لطیف و لوکس
+                                                    </p>
                                                 </section>
                                                 <section class="product-price">
                                                     <p class="price-container">
-                                                        60000<br /> تومان
+                                                        ۲,۸۹۵,۰۰۰<br /> تومان
                                                     </p>
 
                                                 </section>
@@ -400,22 +345,22 @@
                                     <div class="row">
                                         <div class="col-6 col-md-3 mb-p-0">
                                             <div class="card-img rounded">
-                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                                <img src="assets/images/ins-04_result.webp" alt="a" class="w-100">
                                             </div>
                                         </div>
                                         <div class="col-6 col-md-9 mb-p-0">
                                             <div class="product-content-container">
                                                 <section class="topcontent">
                                                     <h3>
-                                                        استیک
-                                                       </h3>
+                                                        تاماهاک استیک
+                                                    </h3>
                                                     <p>
-                                                        استیک های خوشمزه
-                                                        </p>
+                                                        استیک با استخوان بلند
+                                                    </p>
                                                 </section>
                                                 <section class="product-price">
                                                     <p class="price-container">
-                                                        60000<br /> تومان
+                                                        ۵,۰۳۰,۰۰۰<br /> تومان
                                                     </p>
 
                                                 </section>
@@ -453,7 +398,7 @@
                                     <div class="row">
                                         <div class="col-6 col-md-3 mb-p-0">
                                             <div class="card-img rounded">
-                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                                <img src="assets/images/ins-05_result.webp" alt="a" class="w-100">
                                             </div>
                                         </div>
                                         <div class="col-6 col-md-9 mb-p-0">
@@ -461,14 +406,120 @@
                                                 <section class="topcontent">
                                                     <h3>
                                                         استیک
-                                                       </h3>
+                                                    </h3>
                                                     <p>
                                                         استیک های خوشمزه
-                                                        </p>
+                                                    </p>
                                                 </section>
                                                 <section class="product-price">
                                                     <p class="price-container">
-                                                        60000<br /> تومان
+                                                        2,۰۰۰,۰۰۰<br /> تومان
+                                                    </p>
+
+                                                </section>
+                                            </div>
+                                            <div class="add-minu-container">
+                                                <section class="add-remove-basket-main">
+                                                    <div class="input-group">
+                                                        <div class="input-group-text plus-minus-btn-product" readonly>
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                plus-btn">
+                                                                +
+                                                            </a>
+                                                        </div>
+                                                        <input type="number" class="form-control" value="0" readonly
+                                                            placeholder="تعداد" aria-label="Input group
+                                                            example" aria-describedby="btnGroupAddon2" min="0"
+                                                            max="300" />
+                                                        <input type="hidden" value="{$productId}">
+                                                        <div class="input-group-text plus-minus-btn-product">
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                minus-btn">
+                                                                -
+                                                            </a>
+
+                                                        </div>
+                                                    </div>
+                                                </section>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 mb-3">
+                                <div class="card main-page-foodcard">
+                                    <div class="row">
+                                        <div class="col-6 col-md-3 mb-p-0">
+                                            <div class="card-img rounded">
+                                                <img src="assets/images/ins-06_result.webp" alt="a" class="w-100">
+                                            </div>
+                                        </div>
+                                        <div class="col-6 col-md-9 mb-p-0">
+                                            <div class="product-content-container">
+                                                <section class="topcontent">
+                                                    <h3>
+                                                        استیک سرلوین (400gr)
+                                                    </h3>
+                                                    <p>
+                                                        (400 gr) استیک کم‌چرب و خوش‌طعم
+                                                    </p>
+                                                </section>
+                                                <section class="product-price">
+                                                    <p class="price-container">
+                                                        ۲,۴۹۰,۰۰۰<br /> تومان
+                                                    </p>
+
+                                                </section>
+                                            </div>
+                                            <div class="add-minu-container">
+                                                <section class="add-remove-basket-main">
+                                                    <div class="input-group">
+                                                        <div class="input-group-text plus-minus-btn-product" readonly>
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                plus-btn">
+                                                                +
+                                                            </a>
+                                                        </div>
+                                                        <input type="number" class="form-control" value="0" readonly
+                                                            placeholder="تعداد" aria-label="Input group
+                                                            example" aria-describedby="btnGroupAddon2" min="0"
+                                                            max="300" />
+                                                        <input type="hidden" value="{$productId}">
+                                                        <div class="input-group-text plus-minus-btn-product">
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                minus-btn">
+                                                                -
+                                                            </a>
+
+                                                        </div>
+                                                    </div>
+                                                </section>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 mb-3">
+                                <div class="card main-page-foodcard">
+                                    <div class="row">
+                                        <div class="col-6 col-md-3 mb-p-0">
+                                            <div class="card-img rounded">
+                                                <img src="assets/images/ins--07_result.webp" alt="a" class="w-100">
+                                            </div>
+                                        </div>
+                                        <div class="col-6 col-md-9 mb-p-0">
+                                            <div class="product-content-container">
+                                                <section class="topcontent">
+                                                    <h3>
+                                                        آیرون استیک (700gr)
+                                                    </h3>
+                                                    <p>
+                                                        استیک برشی نرم و آبدار
+                                                    </p>
+                                                </section>
+                                                <section class="product-price">
+                                                    <p class="price-container">
+                                                        ۵,۰۰۰,۰۰۰<br /> تومان
                                                     </p>
 
                                                 </section>
@@ -505,30 +556,138 @@
                     </section>
                 </div>
             </section>
-            <section id="esperso-milk1" class="main-product-cat-section">
+            <section id="esperso-milk2" class="main-product-cat-section">
                 <section class="main-title">
-                    <img src="./assets/images/back-cat-1.png" class="w-100" alt="{$firstProductCat}" class="w-100">
+                    <img src="./assets/images/back-cat-2_result.webp" class="w-100" alt="{$firstProductCat}"
+                        class="w-100">
                 </section>
                 <div class="xs-px-0 md-px-3">
                     <section class="container">
                         <div class="row">
+
                             <div class="col-12 col-md-6 mb-3">
                                 <div class="card main-page-foodcard">
                                     <div class="row">
                                         <div class="col-6 col-md-3 mb-p-0">
                                             <div class="card-img rounded">
-                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                                <img src="assets/images/ins-08_result.webp" alt="a" class="w-100">
                                             </div>
                                         </div>
                                         <div class="col-6 col-md-9 mb-p-0">
                                             <div class="product-content-container">
                                                 <section class="topcontent">
                                                     <h3>
-                                                        استیک
-                                                       </h3>
+                                                        جوجه کباب زعفرانی
+                                                    </h3>
                                                     <p>
-                                                        استیک های خوشمزه
-                                                        </p>
+                                                        Koobideh Kebab
+                                                    </p>
+                                                </section>
+                                                <section class="product-price">
+                                                    <p class="price-container">
+                                                        ۳۲۰،۰۰۰<br /> تومان
+                                                    </p>
+
+                                                </section>
+                                            </div>
+                                            <div class="add-minu-container">
+                                                <section class="add-remove-basket-main">
+                                                    <div class="input-group">
+                                                        <div class="input-group-text plus-minus-btn-product" readonly>
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                plus-btn">
+                                                                +
+                                                            </a>
+                                                        </div>
+                                                        <input type="number" class="form-control" value="0" readonly
+                                                            placeholder="تعداد" aria-label="Input group
+                                                            example" aria-describedby="btnGroupAddon2" min="0"
+                                                            max="300" />
+                                                        <input type="hidden" value="{$productId}">
+                                                        <div class="input-group-text plus-minus-btn-product">
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                minus-btn">
+                                                                -
+                                                            </a>
+
+                                                        </div>
+                                                    </div>
+                                                </section>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 mb-3">
+                                <div class="card main-page-foodcard">
+                                    <div class="row">
+                                        <div class="col-6 col-md-3 mb-p-0">
+                                            <div class="card-img rounded">
+                                                <img src="assets/images/ins-09_result.webp" alt="a" class="w-100">
+                                            </div>
+                                        </div>
+                                        <div class="col-6 col-md-9 mb-p-0">
+                                            <div class="product-content-container">
+                                                <section class="topcontent">
+                                                    <h3>
+                                                        کباب زعفرانی
+                                                    </h3>
+                                                    <p>
+                                                        هر سیخ، حدود ۱۵۰ تا ۲۵۰ گرم
+                                                    </p>
+                                                </section>
+                                                <section class="product-price">
+                                                    <p class="price-container">
+                                                        ۲۷۲،۰۰۰<br /> تومان
+                                                    </p>
+
+                                                </section>
+                                            </div>
+                                            <div class="add-minu-container">
+                                                <section class="add-remove-basket-main">
+                                                    <div class="input-group">
+                                                        <div class="input-group-text plus-minus-btn-product" readonly>
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                plus-btn">
+                                                                +
+                                                            </a>
+                                                        </div>
+                                                        <input type="number" class="form-control" value="0" readonly
+                                                            placeholder="تعداد" aria-label="Input group
+                                                            example" aria-describedby="btnGroupAddon2" min="0"
+                                                            max="300" />
+                                                        <input type="hidden" value="{$productId}">
+                                                        <div class="input-group-text plus-minus-btn-product">
+                                                            <a id="addToEsperso-milk1" class="btn
+                                                                minus-btn">
+                                                                -
+                                                            </a>
+
+                                                        </div>
+                                                    </div>
+                                                </section>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 mb-3">
+                                <div class="card main-page-foodcard">
+                                    <div class="row">
+                                        <div class="col-6 col-md-3 mb-p-0">
+                                            <div class="card-img rounded">
+                                                <img src="assets/images/ins-10_result.webp" alt="a" class="w-100">
+                                            </div>
+                                        </div>
+                                        <div class="col-6 col-md-9 mb-p-0">
+                                            <div class="product-content-container">
+                                                <section class="topcontent">
+                                                    <h3>
+                                                        کباب چنجه
+                                                    </h3>
+                                                    <p>
+                                                        هر سیخ، حدود ۱۵۰ تا ۳۰۰ گرم
+                                                    </p>
                                                 </section>
                                                 <section class="product-price">
                                                     <p class="price-container">
@@ -570,234 +729,22 @@
                                     <div class="row">
                                         <div class="col-6 col-md-3 mb-p-0">
                                             <div class="card-img rounded">
-                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                                <img src="assets/images/ins-11_result.webp" alt="a" class="w-100">
                                             </div>
                                         </div>
                                         <div class="col-6 col-md-9 mb-p-0">
                                             <div class="product-content-container">
                                                 <section class="topcontent">
                                                     <h3>
-                                                        استیک
-                                                       </h3>
+                                                        کباب کوبیده
+                                                    </h3>
                                                     <p>
-                                                        استیک های خوشمزه
-                                                        </p>
-                                                </section>
-                                                <section class="product-price">
-                                                    <p class="price-container">
-                                                        60000<br /> تومان
+                                                        هر سیخ، حدود ۱۵۰ تا ۳۰۰ گرم
                                                     </p>
-
-                                                </section>
-                                            </div>
-                                            <div class="add-minu-container">
-                                                <section class="add-remove-basket-main">
-                                                    <div class="input-group">
-                                                        <div class="input-group-text plus-minus-btn-product" readonly>
-                                                            <a id="addToEsperso-milk1" class="btn
-                                                                plus-btn">
-                                                                +
-                                                            </a>
-                                                        </div>
-                                                        <input type="number" class="form-control" value="0" readonly
-                                                            placeholder="تعداد" aria-label="Input group
-                                                            example" aria-describedby="btnGroupAddon2" min="0"
-                                                            max="300" />
-                                                        <input type="hidden" value="{$productId}">
-                                                        <div class="input-group-text plus-minus-btn-product">
-                                                            <a id="addToEsperso-milk1" class="btn
-                                                                minus-btn">
-                                                                -
-                                                            </a>
-
-                                                        </div>
-                                                    </div>
-                                                </section>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-12 col-md-6 mb-3">
-                                <div class="card main-page-foodcard">
-                                    <div class="row">
-                                        <div class="col-6 col-md-3 mb-p-0">
-                                            <div class="card-img rounded">
-                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
-                                            </div>
-                                        </div>
-                                        <div class="col-6 col-md-9 mb-p-0">
-                                            <div class="product-content-container">
-                                                <section class="topcontent">
-                                                    <h3>
-                                                        استیک
-                                                       </h3>
-                                                    <p>
-                                                        استیک های خوشمزه
-                                                        </p>
                                                 </section>
                                                 <section class="product-price">
                                                     <p class="price-container">
-                                                        60000<br /> تومان
-                                                    </p>
-
-                                                </section>
-                                            </div>
-                                            <div class="add-minu-container">
-                                                <section class="add-remove-basket-main">
-                                                    <div class="input-group">
-                                                        <div class="input-group-text plus-minus-btn-product" readonly>
-                                                            <a id="addToEsperso-milk1" class="btn
-                                                                plus-btn">
-                                                                +
-                                                            </a>
-                                                        </div>
-                                                        <input type="number" class="form-control" value="0" readonly
-                                                            placeholder="تعداد" aria-label="Input group
-                                                            example" aria-describedby="btnGroupAddon2" min="0"
-                                                            max="300" />
-                                                        <input type="hidden" value="{$productId}">
-                                                        <div class="input-group-text plus-minus-btn-product">
-                                                            <a id="addToEsperso-milk1" class="btn
-                                                                minus-btn">
-                                                                -
-                                                            </a>
-
-                                                        </div>
-                                                    </div>
-                                                </section>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-12 col-md-6 mb-3">
-                                <div class="card main-page-foodcard">
-                                    <div class="row">
-                                        <div class="col-6 col-md-3 mb-p-0">
-                                            <div class="card-img rounded">
-                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
-                                            </div>
-                                        </div>
-                                        <div class="col-6 col-md-9 mb-p-0">
-                                            <div class="product-content-container">
-                                                <section class="topcontent">
-                                                    <h3>
-                                                        استیک
-                                                       </h3>
-                                                    <p>
-                                                        استیک های خوشمزه
-                                                        </p>
-                                                </section>
-                                                <section class="product-price">
-                                                    <p class="price-container">
-                                                        60000<br /> تومان
-                                                    </p>
-
-                                                </section>
-                                            </div>
-                                            <div class="add-minu-container">
-                                                <section class="add-remove-basket-main">
-                                                    <div class="input-group">
-                                                        <div class="input-group-text plus-minus-btn-product" readonly>
-                                                            <a id="addToEsperso-milk1" class="btn
-                                                                plus-btn">
-                                                                +
-                                                            </a>
-                                                        </div>
-                                                        <input type="number" class="form-control" value="0" readonly
-                                                            placeholder="تعداد" aria-label="Input group
-                                                            example" aria-describedby="btnGroupAddon2" min="0"
-                                                            max="300" />
-                                                        <input type="hidden" value="{$productId}">
-                                                        <div class="input-group-text plus-minus-btn-product">
-                                                            <a id="addToEsperso-milk1" class="btn
-                                                                minus-btn">
-                                                                -
-                                                            </a>
-
-                                                        </div>
-                                                    </div>
-                                                </section>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-12 col-md-6 mb-3">
-                                <div class="card main-page-foodcard">
-                                    <div class="row">
-                                        <div class="col-6 col-md-3 mb-p-0">
-                                            <div class="card-img rounded">
-                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
-                                            </div>
-                                        </div>
-                                        <div class="col-6 col-md-9 mb-p-0">
-                                            <div class="product-content-container">
-                                                <section class="topcontent">
-                                                    <h3>
-                                                        استیک
-                                                       </h3>
-                                                    <p>
-                                                        استیک های خوشمزه
-                                                        </p>
-                                                </section>
-                                                <section class="product-price">
-                                                    <p class="price-container">
-                                                        60000<br /> تومان
-                                                    </p>
-
-                                                </section>
-                                            </div>
-                                            <div class="add-minu-container">
-                                                <section class="add-remove-basket-main">
-                                                    <div class="input-group">
-                                                        <div class="input-group-text plus-minus-btn-product" readonly>
-                                                            <a id="addToEsperso-milk1" class="btn
-                                                                plus-btn">
-                                                                +
-                                                            </a>
-                                                        </div>
-                                                        <input type="number" class="form-control" value="0" readonly
-                                                            placeholder="تعداد" aria-label="Input group
-                                                            example" aria-describedby="btnGroupAddon2" min="0"
-                                                            max="300" />
-                                                        <input type="hidden" value="{$productId}">
-                                                        <div class="input-group-text plus-minus-btn-product">
-                                                            <a id="addToEsperso-milk1" class="btn
-                                                                minus-btn">
-                                                                -
-                                                            </a>
-
-                                                        </div>
-                                                    </div>
-                                                </section>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-12 col-md-6 mb-3">
-                                <div class="card main-page-foodcard">
-                                    <div class="row">
-                                        <div class="col-6 col-md-3 mb-p-0">
-                                            <div class="card-img rounded">
-                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
-                                            </div>
-                                        </div>
-                                        <div class="col-6 col-md-9 mb-p-0">
-                                            <div class="product-content-container">
-                                                <section class="topcontent">
-                                                    <h3>
-                                                        استیک
-                                                       </h3>
-                                                    <p>
-                                                        استیک های خوشمزه
-                                                        </p>
-                                                </section>
-                                                <section class="product-price">
-                                                    <p class="price-container">
-                                                        60000<br /> تومان
+                                                        ۷۵۰،۰۰۰<br /> تومان
                                                     </p>
 
                                                 </section>
@@ -834,9 +781,10 @@
                     </section>
                 </div>
             </section>
-            <section id="esperso-milk1" class="main-product-cat-section">
+            <section id="esperso-milk3" class="main-product-cat-section">
                 <section class="main-title">
-                    <img src="./assets/images/back-cat-1.png" class="w-100" alt="{$firstProductCat}" class="w-100">
+                    <img src="./assets/images/back-cat-3_result.webp" class="w-100" alt="{$firstProductCat}"
+                        class="w-100">
                 </section>
                 <div class="xs-px-0 md-px-3">
                     <section class="container">
@@ -846,22 +794,22 @@
                                     <div class="row">
                                         <div class="col-6 col-md-3 mb-p-0">
                                             <div class="card-img rounded">
-                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                                <img src="assets/images/ins-12_result.webp" alt="a" class="w-100">
                                             </div>
                                         </div>
                                         <div class="col-6 col-md-9 mb-p-0">
                                             <div class="product-content-container">
                                                 <section class="topcontent">
                                                     <h3>
-                                                        استیک
-                                                       </h3>
+                                                        چلو کباب زعفرانی
+                                                    </h3>
                                                     <p>
-                                                        استیک های خوشمزه
-                                                        </p>
+                                                        برنج ایرانی کباب درجه یک
+                                                    </p>
                                                 </section>
                                                 <section class="product-price">
                                                     <p class="price-container">
-                                                        60000<br /> تومان
+                                                        ۱،۱۷۰،۰۰۰<br /> تومان
                                                     </p>
 
                                                 </section>
@@ -899,22 +847,22 @@
                                     <div class="row">
                                         <div class="col-6 col-md-3 mb-p-0">
                                             <div class="card-img rounded">
-                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                                <img src="assets/images/ins-13_result.webp" alt="a" class="w-100">
                                             </div>
                                         </div>
                                         <div class="col-6 col-md-9 mb-p-0">
                                             <div class="product-content-container">
                                                 <section class="topcontent">
                                                     <h3>
-                                                        استیک
-                                                       </h3>
+                                                        کوبیده با کمی پلو
+                                                    </h3>
                                                     <p>
-                                                        استیک های خوشمزه
-                                                        </p>
+                                                        کباب و کمی پلو
+                                                    </p>
                                                 </section>
                                                 <section class="product-price">
                                                     <p class="price-container">
-                                                        60000<br /> تومان
+                                                        ۱،۱۰۰،۰۰۰<br /> تومان
                                                     </p>
 
                                                 </section>
@@ -952,22 +900,22 @@
                                     <div class="row">
                                         <div class="col-6 col-md-3 mb-p-0">
                                             <div class="card-img rounded">
-                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                                <img src="assets/images/ins-14_result.webp" alt="a" class="w-100">
                                             </div>
                                         </div>
                                         <div class="col-6 col-md-9 mb-p-0">
                                             <div class="product-content-container">
                                                 <section class="topcontent">
                                                     <h3>
-                                                        استیک
-                                                       </h3>
+                                                        رویال پلوی زعفرانی
+                                                    </h3>
                                                     <p>
-                                                        استیک های خوشمزه
-                                                        </p>
+                                                        مخصوص سرآشپز
+                                                    </p>
                                                 </section>
                                                 <section class="product-price">
                                                     <p class="price-container">
-                                                        60000<br /> تومان
+                                                        ۵۰۰،۰۰۰<br /> تومان
                                                     </p>
 
                                                 </section>
@@ -1005,22 +953,22 @@
                                     <div class="row">
                                         <div class="col-6 col-md-3 mb-p-0">
                                             <div class="card-img rounded">
-                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                                <img src="assets/images/ins-15_result.webp" alt="a" class="w-100">
                                             </div>
                                         </div>
                                         <div class="col-6 col-md-9 mb-p-0">
                                             <div class="product-content-container">
                                                 <section class="topcontent">
                                                     <h3>
-                                                        استیک
-                                                       </h3>
+                                                        پلو زعفرانی اقتصادی
+                                                    </h3>
                                                     <p>
-                                                        استیک های خوشمزه
-                                                        </p>
+                                                        برنج ایرانی با ته دیگ
+                                                    </p>
                                                 </section>
                                                 <section class="product-price">
                                                     <p class="price-container">
-                                                        60000<br /> تومان
+                                                        ۲۵۰،۰۰۰<br /> تومان
                                                     </p>
 
                                                 </section>
@@ -1058,22 +1006,22 @@
                                     <div class="row">
                                         <div class="col-6 col-md-3 mb-p-0">
                                             <div class="card-img rounded">
-                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                                <img src="assets/images/ins-16_result.webp" alt="a" class="w-100">
                                             </div>
                                         </div>
                                         <div class="col-6 col-md-9 mb-p-0">
                                             <div class="product-content-container">
                                                 <section class="topcontent">
                                                     <h3>
-                                                        استیک
-                                                       </h3>
+                                                        پلو سفید با ته دیگ
+                                                    </h3>
                                                     <p>
-                                                        استیک های خوشمزه
-                                                        </p>
+                                                        پلوی خالی
+                                                    </p>
                                                 </section>
                                                 <section class="product-price">
                                                     <p class="price-container">
-                                                        60000<br /> تومان
+                                                        ۲۵۰،۰۰۰<br /> تومان
                                                     </p>
 
                                                 </section>
@@ -1111,22 +1059,22 @@
                                     <div class="row">
                                         <div class="col-6 col-md-3 mb-p-0">
                                             <div class="card-img rounded">
-                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                                <img src="assets/images/ins-17_result.webp" alt="a" class="w-100">
                                             </div>
                                         </div>
                                         <div class="col-6 col-md-9 mb-p-0">
                                             <div class="product-content-container">
                                                 <section class="topcontent">
                                                     <h3>
-                                                        استیک
-                                                       </h3>
+                                                        پلوی زعفرانی با تزئین
+                                                    </h3>
                                                     <p>
-                                                        استیک های خوشمزه
-                                                        </p>
+                                                        برنج ایرانی زعفران اصل
+                                                    </p>
                                                 </section>
                                                 <section class="product-price">
                                                     <p class="price-container">
-                                                        60000<br /> تومان
+                                                        ۳۵۰،۰۰۰<br /> تومان
                                                     </p>
 
                                                 </section>
@@ -1163,9 +1111,10 @@
                     </section>
                 </div>
             </section>
-            <section id="esperso-milk1" class="main-product-cat-section">
+            <section id="esperso-milk4" class="main-product-cat-section">
                 <section class="main-title">
-                    <img src="./assets/images/back-cat-1.png" class="w-100" alt="{$firstProductCat}" class="w-100">
+                    <img src="./assets/images/back-cat-4_result.webp" class="w-100" alt="{$firstProductCat}"
+                        class="w-100">
                 </section>
                 <div class="xs-px-0 md-px-3">
                     <section class="container">
@@ -1175,22 +1124,22 @@
                                     <div class="row">
                                         <div class="col-6 col-md-3 mb-p-0">
                                             <div class="card-img rounded">
-                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                                <img src="assets/images/ins-18_result.webp" alt="a" class="w-100">
                                             </div>
                                         </div>
                                         <div class="col-6 col-md-9 mb-p-0">
                                             <div class="product-content-container">
                                                 <section class="topcontent">
                                                     <h3>
-                                                        استیک
-                                                       </h3>
+                                                        زرشک پلو با گوشت
+                                                    </h3>
                                                     <p>
-                                                        استیک های خوشمزه
-                                                        </p>
+                                                        پلو گوشت سنتی ایرانی
+                                                    </p>
                                                 </section>
                                                 <section class="product-price">
                                                     <p class="price-container">
-                                                        60000<br /> تومان
+                                                        ۳۵۰،۰۰<br /> تومان
                                                     </p>
 
                                                 </section>
@@ -1228,22 +1177,22 @@
                                     <div class="row">
                                         <div class="col-6 col-md-3 mb-p-0">
                                             <div class="card-img rounded">
-                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                                <img src="assets/images/ins-20_result.webp" alt="a" class="w-100">
                                             </div>
                                         </div>
                                         <div class="col-6 col-md-9 mb-p-0">
                                             <div class="product-content-container">
                                                 <section class="topcontent">
                                                     <h3>
-                                                        استیک
-                                                       </h3>
+                                                        جلو گوشت گیلکی
+                                                    </h3>
                                                     <p>
-                                                        استیک های خوشمزه
-                                                        </p>
+                                                        پلو گوشت گیلان
+                                                    </p>
                                                 </section>
                                                 <section class="product-price">
                                                     <p class="price-container">
-                                                        60000<br /> تومان
+                                                        ۲۵۰،۰۰۰<br /> تومان
                                                     </p>
 
                                                 </section>
@@ -1281,22 +1230,22 @@
                                     <div class="row">
                                         <div class="col-6 col-md-3 mb-p-0">
                                             <div class="card-img rounded">
-                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                                <img src="assets/images/ins-21_result.webp" alt="a" class="w-100">
                                             </div>
                                         </div>
                                         <div class="col-6 col-md-9 mb-p-0">
                                             <div class="product-content-container">
                                                 <section class="topcontent">
                                                     <h3>
-                                                        استیک
-                                                       </h3>
+                                                        برنج زعفرانی با دو سیخ کباب
+                                                    </h3>
                                                     <p>
-                                                        استیک های خوشمزه
-                                                        </p>
+                                                        زرشک پلو با کباب
+                                                    </p>
                                                 </section>
                                                 <section class="product-price">
                                                     <p class="price-container">
-                                                        60000<br /> تومان
+                                                        ۱،۲۵۰،۰۰۰<br /> تومان
                                                     </p>
 
                                                 </section>
@@ -1334,22 +1283,22 @@
                                     <div class="row">
                                         <div class="col-6 col-md-3 mb-p-0">
                                             <div class="card-img rounded">
-                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                                <img src="assets/images/ins-22_result.webp" alt="a" class="w-100">
                                             </div>
                                         </div>
                                         <div class="col-6 col-md-9 mb-p-0">
                                             <div class="product-content-container">
                                                 <section class="topcontent">
                                                     <h3>
-                                                        استیک
-                                                       </h3>
+                                                        زرشک پلو کوکو سبزی کباب
+                                                    </h3>
                                                     <p>
-                                                        استیک های خوشمزه
-                                                        </p>
+                                                        یک پرس لاکچری
+                                                    </p>
                                                 </section>
                                                 <section class="product-price">
                                                     <p class="price-container">
-                                                        60000<br /> تومان
+                                                        ۱،۰۳۵،۰۰۰<br /> تومان
                                                     </p>
 
                                                 </section>
@@ -1387,22 +1336,22 @@
                                     <div class="row">
                                         <div class="col-6 col-md-3 mb-p-0">
                                             <div class="card-img rounded">
-                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                                <img src="assets/images/ins-23_result.webp" alt="a" class="w-100">
                                             </div>
                                         </div>
                                         <div class="col-6 col-md-9 mb-p-0">
                                             <div class="product-content-container">
                                                 <section class="topcontent">
                                                     <h3>
-                                                        استیک
-                                                       </h3>
+                                                        سرویس چلو کباب سه نفره
+                                                    </h3>
                                                     <p>
-                                                        استیک های خوشمزه
-                                                        </p>
+                                                        سرویس کباب
+                                                    </p>
                                                 </section>
                                                 <section class="product-price">
                                                     <p class="price-container">
-                                                        60000<br /> تومان
+                                                        ۵،۰۰۰،۰۰۰<br /> تومان
                                                     </p>
 
                                                 </section>
@@ -1440,22 +1389,22 @@
                                     <div class="row">
                                         <div class="col-6 col-md-3 mb-p-0">
                                             <div class="card-img rounded">
-                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                                <img src="assets/images/ins-24_result.webp" alt="a" class="w-100">
                                             </div>
                                         </div>
                                         <div class="col-6 col-md-9 mb-p-0">
                                             <div class="product-content-container">
                                                 <section class="topcontent">
                                                     <h3>
-                                                        استیک
-                                                       </h3>
+                                                        چلو کباب اعیانی
+                                                    </h3>
                                                     <p>
-                                                        استیک های خوشمزه
-                                                        </p>
+                                                        مرغ عالی خوشمزه
+                                                    </p>
                                                 </section>
                                                 <section class="product-price">
                                                     <p class="price-container">
-                                                        60000<br /> تومان
+                                                        ۲،۳۰۰،۰۰۰<br /> تومان
                                                     </p>
 
                                                 </section>
@@ -1492,9 +1441,10 @@
                     </section>
                 </div>
             </section>
-            <section id="esperso-milk1" class="main-product-cat-section">
+            <section id="esperso-milk5" class="main-product-cat-section">
                 <section class="main-title">
-                    <img src="./assets/images/back-cat-1.png" class="w-100" alt="{$firstProductCat}" class="w-100">
+                    <img src="./assets/images/back-cat-5_result.webp" class="w-100" alt="{$firstProductCat}"
+                        class="w-100">
                 </section>
                 <div class="xs-px-0 md-px-3">
                     <section class="container">
@@ -1504,22 +1454,22 @@
                                     <div class="row">
                                         <div class="col-6 col-md-3 mb-p-0">
                                             <div class="card-img rounded">
-                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                                <img src="assets/images/ins-25_result.webp" alt="a" class="w-100">
                                             </div>
                                         </div>
                                         <div class="col-6 col-md-9 mb-p-0">
                                             <div class="product-content-container">
                                                 <section class="topcontent">
                                                     <h3>
-                                                        استیک
-                                                       </h3>
+                                                        پلو کباب و یک سیخ مرغ
+                                                    </h3>
                                                     <p>
-                                                        استیک های خوشمزه
-                                                        </p>
+                                                        سرویس کباب و مرغ
+                                                    </p>
                                                 </section>
                                                 <section class="product-price">
                                                     <p class="price-container">
-                                                        60000<br /> تومان
+                                                        ۲،۱۰۰،۰۰۰<br /> تومان
                                                     </p>
 
                                                 </section>
@@ -1557,22 +1507,22 @@
                                     <div class="row">
                                         <div class="col-6 col-md-3 mb-p-0">
                                             <div class="card-img rounded">
-                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                                <img src="assets/images/ins-26_result.webp" alt="a" class="w-100">
                                             </div>
                                         </div>
                                         <div class="col-6 col-md-9 mb-p-0">
                                             <div class="product-content-container">
                                                 <section class="topcontent">
                                                     <h3>
-                                                        استیک
-                                                       </h3>
+                                                        سرویس پلو مرغ سه نفره
+                                                    </h3>
                                                     <p>
-                                                        استیک های خوشمزه
-                                                        </p>
+                                                        سرویس های خوشمزه
+                                                    </p>
                                                 </section>
                                                 <section class="product-price">
                                                     <p class="price-container">
-                                                        60000<br /> تومان
+                                                        ۵،۰۰۰،۰۰۰<br /> تومان
                                                     </p>
 
                                                 </section>
@@ -1610,22 +1560,22 @@
                                     <div class="row">
                                         <div class="col-6 col-md-3 mb-p-0">
                                             <div class="card-img rounded">
-                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                                <img src="assets/images/ins-27_result.webp" alt="a" class="w-100">
                                             </div>
                                         </div>
                                         <div class="col-6 col-md-9 mb-p-0">
                                             <div class="product-content-container">
                                                 <section class="topcontent">
                                                     <h3>
-                                                        استیک
-                                                       </h3>
+                                                        دو پرس مرغ و پلو زعفرانی
+                                                    </h3>
                                                     <p>
-                                                        استیک های خوشمزه
-                                                        </p>
+                                                        زرشک پلو اعیانی
+                                                    </p>
                                                 </section>
                                                 <section class="product-price">
                                                     <p class="price-container">
-                                                        60000<br /> تومان
+                                                        ۱،۴۰۰،۰۰۰<br /> تومان
                                                     </p>
 
                                                 </section>
@@ -1663,22 +1613,22 @@
                                     <div class="row">
                                         <div class="col-6 col-md-3 mb-p-0">
                                             <div class="card-img rounded">
-                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                                <img src="assets/images/ins-28_result.webp" alt="a" class="w-100">
                                             </div>
                                         </div>
                                         <div class="col-6 col-md-9 mb-p-0">
                                             <div class="product-content-container">
                                                 <section class="topcontent">
                                                     <h3>
-                                                        استیک
-                                                       </h3>
+                                                        مرغ سنتی گیلکی
+                                                    </h3>
                                                     <p>
-                                                        استیک های خوشمزه
-                                                        </p>
+                                                        مرغ های سخاری خوشمزه
+                                                    </p>
                                                 </section>
                                                 <section class="product-price">
                                                     <p class="price-container">
-                                                        60000<br /> تومان
+                                                        ۱،۱۱۰،۰۰۰<br /> تومان
                                                     </p>
 
                                                 </section>
@@ -1716,22 +1666,22 @@
                                     <div class="row">
                                         <div class="col-6 col-md-3 mb-p-0">
                                             <div class="card-img rounded">
-                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                                <img src="assets/images/ins-29_result.webp" alt="a" class="w-100">
                                             </div>
                                         </div>
                                         <div class="col-6 col-md-9 mb-p-0">
                                             <div class="product-content-container">
                                                 <section class="topcontent">
                                                     <h3>
-                                                        استیک
-                                                       </h3>
+                                                        خوراک مرغ شمالی
+                                                    </h3>
                                                     <p>
-                                                        استیک های خوشمزه
-                                                        </p>
+                                                        خوراک های خوشمزه
+                                                    </p>
                                                 </section>
                                                 <section class="product-price">
                                                     <p class="price-container">
-                                                        60000<br /> تومان
+                                                        ۱،۰۱۰،۰۰۰<br /> تومان
                                                     </p>
 
                                                 </section>
@@ -1769,22 +1719,22 @@
                                     <div class="row">
                                         <div class="col-6 col-md-3 mb-p-0">
                                             <div class="card-img rounded">
-                                                <img src="assets/images/steak.jpg" alt="a" class="w-100">
+                                                <img src="assets/images/ins-30_result.webp" alt="a" class="w-100">
                                             </div>
                                         </div>
                                         <div class="col-6 col-md-9 mb-p-0">
                                             <div class="product-content-container">
                                                 <section class="topcontent">
                                                     <h3>
-                                                        استیک
-                                                       </h3>
+                                                        چلو مرغ سرآشپز
+                                                    </h3>
                                                     <p>
                                                         استیک های خوشمزه
-                                                        </p>
+                                                    </p>
                                                 </section>
                                                 <section class="product-price">
                                                     <p class="price-container">
-                                                        60000<br /> تومان
+                                                        ۹۰۰،۰۰۰<br /> تومان
                                                     </p>
 
                                                 </section>
@@ -1851,7 +1801,7 @@
                 <div id="cat-number-<?=$number?>"
                     class="border border-dark rounded cursor-pointer col-3 d-flex flex-column justify-contenet-center align-items-center">
                     <p class="product-icon">
-                        <img src="assets/images/steak.png" alt="steak" class="w-100">
+                        <img src="assets/images/ins-31_result.webp" alt="steak" class="w-100">
                     </p>
                     <p class="product-icon-txt">
                         استیک
@@ -1864,8 +1814,9 @@
             <div class="cart-number-container">
                 <span>
                     0
+                </span>
             </div>
-            <img src="./assets/images/tray.png" alt="گارسون رستوران داینو" class="w-100">
+            <img src="./assets/images/tray_result.webp" alt="گارسون رستوران داینو" class="w-100">
             <p class="end-order">
                 پایان سفارش
             </p>
